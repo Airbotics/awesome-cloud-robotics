@@ -65,6 +65,7 @@ The list provides awesome resources about each of them.
 
 - [AWS Robomaker](https://aws.amazon.com/robomaker/) - Run, scale, and automate robotics simulation.
 
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 - [Bridge Robotics](https://bridgerobotics.com) - Smarter Fleet Management Solutions.
 
 - [bThere.ai](https://bthere.ai) - Monitor and control your robots, from anywhere in the world.
